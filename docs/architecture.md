@@ -31,7 +31,7 @@ page load
        └─ event handlers (submit, copy, share, provider click)
 ```
 
-Any key press, click, scroll or touch during the replay skips to the end and cancels the redirect. Users with `prefers-reduced-motion: reduce` skip the animation entirely and are redirected after a short pause.
+The replay always plays to the end: clicks, key presses, scrolling and touches don't interrupt it or cancel the redirect. Users with `prefers-reduced-motion: reduce` skip the animation entirely and are redirected after a short pause.
 
 ## Design decisions
 
